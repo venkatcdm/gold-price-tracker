@@ -628,5 +628,19 @@
       "source_updated": "2026-12-03T09:32:12+05:30",
       "fetched_at": "2026-12-03T14:11:25.214702+05:30"
     }
+  },
+  "2026-12-04": {
+    "india": {
+      "rate_per_gram": 12273,
+      "source": "India Bullion and Jewellers Association (IBJA)",
+      "source_updated": "2026-12-04",
+      "fetched_at": "2026-12-04T21:10:34.654034+05:30"
+    },
+    "chennai": {
+      "rate_per_gram": 11655,
+      "source": "Chennai Wholesale Jewellers Association (CWJA)",
+      "source_updated": "2026-12-04T16:13:41+05:30",
+      "fetched_at": "2026-12-04T21:10:35.422161+05:30"
+    }
   }
 }
